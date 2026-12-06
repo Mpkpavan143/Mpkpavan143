@@ -1,6 +1,6 @@
 # Hi, I'm Munavath Pavan Kalyan
 
-M.Tech (Electric Vehicles) at IIT Madras. I build circuit-level and equation-based Simulink models of electric-vehicle powertrains, power converters and battery systems, and I write down the simulated results for each one.
+M.Tech (Electric Vehicles) at IIT Madras. I build circuit-level and equation-based Simulink models of electric-vehicle powertrains, power converters and battery systems, and I test motor control on real hardware with STM32 boards. I write down the results for each project.
 
 **Research interests:** EV battery management and health prediction, power converters for EV charging and auxiliary supplies, vehicle dynamics and control, and machine-learning-based fault detection.
 
@@ -12,9 +12,9 @@ All of these are in one repository, [ev-simulink-projects](https://github.com/Mp
 |---|---|
 | [P01 to P08: EV Powertrain and Power Electronics in Simulink](https://github.com/Mpkpavan143/ev-simulink-projects) | Eight projects, from a three-phase inverter to a complete 480 V electric vehicle with BMS, DC-DC converter and on-board charger |
 | [P10: Equation-based model of the 2015 Chevrolet Spark EV](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P10_Spark_EV_Equation_Model) | Reproduces battery current, SOC and voltage of a car tested at Argonne National Laboratory; average error 0.49 % SOC across four cycles |
+| [P13: DC motor speed control on STM32 (hardware)](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P13_DC_Motor_Speed_Control_STM32) | Measured on a real bench: PI speed control of a 12 V geared motor, with and without an encoder in the feedback path; photos, scope plots and Simulink models |
 | [P09: BMS sensor fault detection](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P09_BMS_Sensor_Fault_Detection) | Simulink BMS for a four-cell Li-ion pack that detects and isolates faulty voltage and current sensors |
 | [P11: Interleaved synchronous buck converter](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P11_Interleaved_Buck_Converter_48V_13V5) | 1.8 kW, 48 V to 13.5 V: design, Simulink model and Altium PCB |
-| [P13: DC motor speed control on STM32](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P13_DC_Motor_Speed_Control_STM32) | PI speed control of a 12 V geared motor, with and without an encoder in the feedback path |
 | [P12: Lane-change yaw control](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P12_Lane_Change_Yaw_Control) | PID and LQR yaw-moment control on a nonlinear bicycle model with Pacejka tyres |
 
 More: [P14 single-phase full-bridge inverter](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P14_Single_Phase_Full_Bridge_Inverter), [P15 ESP32 light control](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P15_ESP32_Light_Control).
