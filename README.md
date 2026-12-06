@@ -6,16 +6,18 @@ M.Tech (Electric Vehicles) at IIT Madras. I build circuit-level and equation-bas
 
 ## Featured projects
 
+All of these are in one repository, [ev-simulink-projects](https://github.com/Mpkpavan143/ev-simulink-projects), as numbered folders.
+
 | Project | What it shows |
 |---|---|
-| [EV Powertrain and Power Electronics in Simulink](https://github.com/Mpkpavan143/ev-simulink-projects) | Eight projects, from a three-phase inverter to a complete 480 V electric vehicle with BMS, DC-DC converter and on-board charger |
-| [Equation-based model of the 2015 Chevrolet Spark EV](https://github.com/Mpkpavan143/spark-ev-simulink-model) | Reproduces battery current, SOC and voltage of a car tested at Argonne National Laboratory; average error 0.49 % SOC across four cycles |
-| [BMS sensor fault detection](https://github.com/Mpkpavan143/bms-sensor-fault-detection) | Simulink BMS for a four-cell Li-ion pack that detects and isolates faulty voltage and current sensors |
-| [Interleaved synchronous buck converter](https://github.com/Mpkpavan143/interleaved-synchronous-buck-converter-48v-13v5) | 1.8 kW, 48 V to 13.5 V: design, Simulink model and Altium PCB |
-| [DC motor speed control on STM32](https://github.com/Mpkpavan143/dc-motor-speed-control-stm32) | PI speed control of a 12 V geared motor, with and without an encoder in the feedback path |
-| [Lane-change yaw control](https://github.com/Mpkpavan143/lane-change-yaw-control-pid-lqr) | PID and LQR yaw-moment control on a nonlinear bicycle model with Pacejka tyres |
+| [P01 to P08: EV Powertrain and Power Electronics in Simulink](https://github.com/Mpkpavan143/ev-simulink-projects) | Eight projects, from a three-phase inverter to a complete 480 V electric vehicle with BMS, DC-DC converter and on-board charger |
+| [P10: Equation-based model of the 2015 Chevrolet Spark EV](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P10_Spark_EV_Equation_Model) | Reproduces battery current, SOC and voltage of a car tested at Argonne National Laboratory; average error 0.49 % SOC across four cycles |
+| [P09: BMS sensor fault detection](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P09_BMS_Sensor_Fault_Detection) | Simulink BMS for a four-cell Li-ion pack that detects and isolates faulty voltage and current sensors |
+| [P11: Interleaved synchronous buck converter](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P11_Interleaved_Buck_Converter_48V_13V5) | 1.8 kW, 48 V to 13.5 V: design, Simulink model and Altium PCB |
+| [P13: DC motor speed control on STM32](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P13_DC_Motor_Speed_Control_STM32) | PI speed control of a 12 V geared motor, with and without an encoder in the feedback path |
+| [P12: Lane-change yaw control](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P12_Lane_Change_Yaw_Control) | PID and LQR yaw-moment control on a nonlinear bicycle model with Pacejka tyres |
 
-More: [single-phase full-bridge inverter](https://github.com/Mpkpavan143/single-phase-full-bridge-inverter), [ESP32 light control](https://github.com/Mpkpavan143/esp32-light-control).
+More: [P14 single-phase full-bridge inverter](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P14_Single_Phase_Full_Bridge_Inverter), [P15 ESP32 light control](https://github.com/Mpkpavan143/ev-simulink-projects/tree/main/P15_ESP32_Light_Control).
 
 ## Publications
 
