@@ -1,18 +1,41 @@
-# Hi, I'm M Pavan Kalyan
+# Hi, I'm Munavath Pavan Kalyan
 
-I build circuit-level Simulink and Simscape models of electric-vehicle powertrains, motor drives, converters and battery systems, and I write down the simulated results for each one.
+M.Tech (Electric Vehicles) at IIT Madras. I build circuit-level and equation-based Simulink models of electric-vehicle powertrains, power converters and battery systems, and I write down the simulated results for each one.
+
+**Research interests:** EV battery management and health prediction, power converters for EV charging and auxiliary supplies, vehicle dynamics and control, and machine-learning-based fault detection.
 
 ## Featured projects
 
 | Project | What it shows |
 |---|---|
 | [EV Powertrain and Power Electronics in Simulink](https://github.com/Mpkpavan143/ev-simulink-projects) | Eight projects, from a three-phase inverter to a complete 480 V electric vehicle with BMS, DC-DC converter and on-board charger |
+| [Equation-based model of the 2015 Chevrolet Spark EV](https://github.com/Mpkpavan143/spark-ev-simulink-model) | Reproduces battery current, SOC and voltage of a car tested at Argonne National Laboratory; average error 0.49 % SOC across four cycles |
 | [BMS sensor fault detection](https://github.com/Mpkpavan143/bms-sensor-fault-detection) | Simulink BMS for a four-cell Li-ion pack that detects and isolates faulty voltage and current sensors |
-| [DC motor speed control on STM32](https://github.com/Mpkpavan143/dc-motor-speed-control-stm32) | Closed-loop speed control of a 12 V geared motor with encoder and sensorless speed estimation |
 | [Interleaved synchronous buck converter](https://github.com/Mpkpavan143/interleaved-synchronous-buck-converter-48v-13v5) | 1.8 kW, 48 V to 13.5 V: design, Simulink model and Altium PCB |
+| [DC motor speed control on STM32](https://github.com/Mpkpavan143/dc-motor-speed-control-stm32) | PI speed control of a 12 V geared motor, with and without an encoder in the feedback path |
 | [Lane-change yaw control](https://github.com/Mpkpavan143/lane-change-yaw-control-pid-lqr) | PID and LQR yaw-moment control on a nonlinear bicycle model with Pacejka tyres |
-| [Single-phase full-bridge inverter](https://github.com/Mpkpavan143/single-phase-full-bridge-inverter) | Square-wave, PWM and multi-pulse gate control in Simscape Electrical |
+
+More: [single-phase full-bridge inverter](https://github.com/Mpkpavan143/single-phase-full-bridge-inverter), [ESP32 light control](https://github.com/Mpkpavan143/esp32-light-control).
+
+## Publications
+
+- Efficient On-Board EV Battery Charger Using LLC Resonant Converter and Totem-Pole PFC. 2025 3rd International Conference on Power Electronics and Energy (ICPEE 2025), IEEE.
+- Predicting Battery Life Performance Using Artificial Intelligence Techniques. International Journal of Informatics and Communication Technology, Vol. 15, No. 2, 2026. [DOI: 10.11591/ijict.v15i2.pp805-812](https://doi.org/10.11591/ijict.v15i2.pp805-812)
 
 ## Skills
 
-Simulink and Simscape Electrical, MATLAB, power electronics, motor control (field oriented control, direct torque control, V/f), battery management systems, CAN networks, STM32 embedded control, PCB design in Altium.
+| Area | Skills |
+|---|---|
+| Programming | Python, MATLAB, C/C++, LaTeX |
+| Simulation and design | MATLAB/Simulink, Simscape Electrical, Proteus, NI Multisim, Altium Designer |
+| Electrical | Power electronics, electric machines, control systems, power systems, battery modelling |
+| Embedded | STM32, Arduino, NodeMCU, ESP32, sensor interfacing |
+
+## Education and recognition
+
+- M.Tech, Electric Vehicles, IIT Madras (2026 to 2028). B.Tech, Electrical and Electronics Engineering, IIIT Bhubaneswar (2022 to 2026, CGPA 8.37).
+- Smart India Hackathon 2024, university-level winner (Smart Irrigation System). Member, Team for Automotive Research and Student Activities (TARS).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/m-kalyan-eee) · [Email](mailto:mpkkalyan@gmail.com)
