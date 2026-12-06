@@ -19,7 +19,7 @@ More: [single-phase full-bridge inverter](https://github.com/Mpkpavan143/single-
 
 ## Publications
 
-- Efficient On-Board EV Battery Charger Using LLC Resonant Converter and Totem-Pole PFC. 2025 3rd International Conference on Power Electronics and Energy (ICPEE 2025), IEEE.
+- Efficient On-Board EV Battery Charger Using LLC Resonant Converter and Totem-Pole PFC. 2025 3rd International Conference on Power Electronics and Energy (ICPEE 2025), IEEE. [DOI: 10.1109/ICPEE65973.2025.11411489](https://doi.org/10.1109/ICPEE65973.2025.11411489)
 - Predicting Battery Life Performance Using Artificial Intelligence Techniques. International Journal of Informatics and Communication Technology, Vol. 15, No. 2, 2026. [DOI: 10.11591/ijict.v15i2.pp805-812](https://doi.org/10.11591/ijict.v15i2.pp805-812)
 
 ## Skills
